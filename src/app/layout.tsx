@@ -61,6 +61,9 @@ export const metadata: Metadata = {
       follow: true,
     },
   },
+  verification: {
+    google: 'YeaTjdryBZj1z9Er3vQ31bL3yDZ2Vm-3qkPs1ShGvJs',
+  },
 };
 
 const organizationJsonLd = {
