@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-navy-950: #05162B;
+  --color-navy-900: #082344;
+  --color-navy-800: #0B3A6E;
+  --color-navy-700: #125B9A;
+  --color-navy-600: #1B75BC;
+  --color-crimson-700: #8D0C15;
+  --color-crimson-600: #A6111B;
+  --color-crimson-500: #C4161C;
+  --color-gold-600: #B37E1E;
+  --color-gold-500: #C8942E;
+  --color-gold-400: #DFAF4E;
+  --color-stone-50: #F8F9FB;
+  --color-stone-100: #F0F2F6;
+
+  --font-arabic: "Cairo", "Segoe UI", Tahoma, system-ui, -apple-system, sans-serif;
+  --font-latin: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html[lang="ar"] body {
+  font-family: var(--font-arabic);
+}
+
+html[lang="en"] body {
+  font-family: var(--font-latin);
+}
+
+body {
+  background-color: #ffffff;
+  color: #0f172a;
+  overflow-x: hidden;
+}
+
+/* Architectural blueprint subtle background grid */
+.bg-blueprint-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.bg-blueprint-light {
+  background-image:
+    linear-gradient(to right, rgba(11, 58, 110, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(11, 58, 110, 0.045) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #0b3a6e;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a6111b;
+}
