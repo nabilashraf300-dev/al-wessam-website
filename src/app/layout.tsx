@@ -62,7 +62,10 @@ export const metadata: Metadata = {
     },
   },
   verification: {
-    google: 'YeaTjdryBZj1z9Er3vQ31bL3yDZ2Vm-3qkPs1ShGvJs',
+    google: [
+      'YeaTjdryBZj1z9Er3vQ31bL3yDZ2Vm-3qkPs1ShGvJs',
+      'quGzzc1FJXYB2NvxkdMJBgJjRaMfe9sswfb-ZK6YxRc',
+    ],
   },
 };
 
