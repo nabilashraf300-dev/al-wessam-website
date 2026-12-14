@@ -5,7 +5,7 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import FloatingWhatsApp from '@/components/FloatingWhatsApp';
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://al-wessam-website.vercel.app';
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://alwessam.com.sa';
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

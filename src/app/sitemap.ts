@@ -2,7 +2,7 @@ import type { MetadataRoute } from 'next';
 import { allProjects } from '@/data/projects';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://al-wessam-website.vercel.app';
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://alwessam.com.sa';
   const staticRoutes = ['', '/about', '/services', '/projects', '/certifications', '/contact'].map((route) => ({
     url: `${baseUrl}${route}`,
     lastModified: new Date(),
